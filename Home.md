@@ -13,6 +13,7 @@
 <h2 style="font-size:large;"><abbr title="Accessible Rich Internet Applications">ARIA</abbr>関連</h2>
 <ul>
 <li><a href="wai-aria/">WAI-ARIA 1.0</a></li>
+<li><a href="wai-aria-1.1/">WAI-ARIA 1.1</a></li>
 <li><a href="WCAG20-TECHS_aria.html">Techniques for WCAG 2.0 ARIAパート</a></li>
 </ul>
 <h2 style="font-size:large;">CSS関連</h2>
