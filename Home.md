@@ -4,23 +4,23 @@
 <h2 style="font-size:large;">HTML5関連</h2>
 <p><a href="https://github.com/momdo/momdo.github.io/wiki/html5/">HTML5のページ</a>に関連情報があります。</p>
 <ul>
-<li><a href="//momdo.github.io/html5/Overview.html">W3C HTML 5.0</a></li>
-<li><a href="html51/Overview.html">W3C HTML 5.1</a></li>
-<li><a href="html5-diff/">HTML5 Differences from HTML4（HTML4からのHTML5の差分）</a></li>
-<li><a href="html-alt-techniques/">HTML5: 有用な代替テキストを提供するためのテクニック</a></li>
+<li><a href="http://momdo.github.io/html5/Overview.html">W3C HTML 5.0</a></li>
+<li><a href="http://momdo.github.io/html51/Overview.html">W3C HTML 5.1</a></li>
+<li><a href="http://momdo.github.io/html5-diff/">HTML5 Differences from HTML4（HTML4からのHTML5の差分）</a></li>
+<li><a href="http://momdo.github.io/html-alt-techniques/">HTML5: 有用な代替テキストを提供するためのテクニック</a></li>
 
 </ul>
 <h2 style="font-size:large;"><abbr title="Accessible Rich Internet Applications">ARIA</abbr>関連</h2>
 <ul>
-<li><a href="wai-aria/">WAI-ARIA 1.0</a></li>
-<li><a href="wai-aria-1.1/">WAI-ARIA 1.1</a></li>
-<li><a href="WCAG20-TECHS_aria.html">Techniques for WCAG 2.0 ARIAパート</a></li>
+<li><a href="http://momdo.github.io/wai-aria/">WAI-ARIA 1.0</a></li>
+<li><a href="http://momdo.github.io/wai-aria-1.1/">WAI-ARIA 1.1</a></li>
+<li><a href="http://momdo.github.io/WCAG20-TECHS_aria.html">Techniques for WCAG 2.0 ARIAパート</a></li>
 </ul>
 <h2 style="font-size:large;">CSS関連</h2>
 <ul>
-<li><a href="css2/cover.html">CSS2.1 <abbr title="Editor's Draft">ED</a></li>
-<li><a href="css-ui">CSS Basic User Interface Module Level 3 (CSS3 UI)</a></li>
-<li><a href="css3-values">CSS Values and Units Module Level 3</a></li>
+<li><a href="http://momdo.github.io/css2/cover.html">CSS2.1 <abbr title="Editor's Draft">ED</a></li>
+<li><a href="http://momdo.github.io/css-ui">CSS Basic User Interface Module Level 3 (CSS3 UI)</a></li>
+<li><a href="http://momdo.github.io/css3-values">CSS Values and Units Module Level 3</a></li>
 </ul>
 
 <h2 style="font-size:large;">コンタクト</h2>
