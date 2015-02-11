@@ -4,7 +4,7 @@
 <h2 style="font-size:large;">HTML5関連</h2>
 <p><a href="https://github.com/momdo/momdo.github.io/wiki/html5/">HTML5のページ</a>に関連情報があります。</p>
 <ul>
-<li><a href="html5/Overview.html">W3C HTML 5.0</a></li>
+<li><a href="//momdo.github.io/html5/Overview.html">W3C HTML 5.0</a></li>
 <li><a href="html51/Overview.html">W3C HTML 5.1</a></li>
 <li><a href="html5-diff/">HTML5 Differences from HTML4（HTML4からのHTML5の差分）</a></li>
 <li><a href="html-alt-techniques/">HTML5: 有用な代替テキストを提供するためのテクニック</a></li>
