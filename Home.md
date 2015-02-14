@@ -30,4 +30,4 @@
 <p>お金を送って応援したいという方がおられましたら、<a href="https://www.amazon.co.jp/gp/product/B004N3APGO/momdos35xreac-22/ref=nosim">Amazon.co.jp： Amazonギフト券- Eメールタイプ</a>で<code>xmomdo@gmail.com</code>までお待ちしております。</p>
 
 ##二次著作権について
-訳者のGitHubアカウントに置かれているW3C仕様翻訳物の二次著作権は、W3C Document Licenseに従うものとします。詳しくは、<a href="http://momdo.s35.xrea.com/web-html-test/spec/licence.html">当サイトのW3C翻訳物について</a>を参照ください。
+訳者のGitHubアカウントに置かれているW3C仕様翻訳物の二次著作権は、特に断りの無い限り、W3C Document Licenseに従うものとします。詳しくは、<a href="http://momdo.s35.xrea.com/web-html-test/spec/licence.html">当サイトのW3C翻訳物について</a>を参照ください。
