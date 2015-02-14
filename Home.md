@@ -18,7 +18,7 @@
 </ul>
 <h2 style="font-size:large;">CSS関連</h2>
 <ul>
-<li><a href="http://momdo.github.io/css2/cover.html">CSS2.2 <abbr title="Editor's Draft">ED</a></li>
+<li><a href="http://momdo.github.io/css2/cover.html">CSS 2.2 <abbr title="Editor's Draft">ED</a></li>
 <li><a href="http://momdo.github.io/css-ui">CSS Basic User Interface Module Level 3 (CSS3 UI)</a></li>
 <li><a href="http://momdo.github.io/css3-values">CSS Values and Units Module Level 3</a></li>
 </ul>
