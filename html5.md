@@ -36,4 +36,4 @@ HTML5仕様が通しで日本語で読めたらいいな、って念じていた
 
 Project:HTML5日本語化が始まってすぐのHTML5仕様について、1節分の翻訳案を練っていただいたSaint1991に感謝します。また、翻訳に関して相談に乗ってもらっている[@m61k](https://twitter.com/m61k)にこの場を借りてお礼申し上げます。
 
-これまでに翻訳について有用なコメントをしてくれた[@itochat](https://twitter.com/itochat)、[@yu_tang_](https://twitter.com/yu_tang_)、[@t_ashula](https://twitter.com/t_ashula)、[@hail2u_](https://twitter.com/hail2u_)、[@suzukima](https://twitter.com/suzukima)、[@ahera](https://twitter.com/ahera)、[@Takenspc](https://twitter.com/Takenspc)、[@uasi](https://twitter.com/uasi)の諸氏に感謝します。
+これまでに翻訳について有用なコメントをしてくれた[@itochat](https://twitter.com/itochat)、[@yu_tang_](https://twitter.com/yu_tang_)、[@t_ashula](https://twitter.com/t_ashula)、[@hail2u_](https://twitter.com/hail2u_)、[@suzukima](https://twitter.com/suzukima)、[@ahera](https://twitter.com/ahera)、[@Takenspc](https://twitter.com/Takenspc)、[@uasi](https://twitter.com/uasi)、<a href="https://twitter.com/ukaremode">@ukaremode</a>の諸氏に感謝します。
