@@ -1,6 +1,6 @@
 #W3C仕様日本語訳置き場Wiki
 
-<p>W3C仕様の日本語訳置き場。コミットログは<a href="https://github.com/momdo/momdo.github.io">リポジトリ</a>からどうぞ。<a href="http://momdo.s35.xrea.com/web-html-test/index.html">血統の森 web実験小屋</a>から移行中なので、お探しのW3C訳が移行前のサイトにあるかもしれません。</p>
+<p>W3C仕様の日本語訳置き場。コミットログは<a href="https://github.com/momdo/momdo.github.io">リポジトリー</a>からどうぞ。<a href="http://momdo.s35.xrea.com/web-html-test/index.html">血統の森 web実験小屋</a>から移行中なので、お探しのW3C訳が移行前のサイトにあるかもしれません。</p>
 <h2 style="font-size:large;">HTML5関連</h2>
 <p><a href="https://github.com/momdo/momdo.github.io/wiki/html5/">HTML5のページ</a>に関連情報があります。</p>
 <ul>
