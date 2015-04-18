@@ -6,6 +6,7 @@
 <ul>
 <li><a href="http://momdo.github.io/html5/Overview.html">W3C HTML 5.0</a>（ウェブ制作者向け記述のみの部分訳）</li>
 <li><a href="http://momdo.github.io/html51/Overview.html">W3C HTML 5.1</a>（翻訳追随を放棄）</li>
+<li><a href="http://momdo.github.io/html-aria/">ARIA in HTML</a>（HTML 5.1のARIAモジュール仕様）</li>
 <li><a href="http://momdo.github.io/html5-diff/">HTML5 Differences from HTML4（HTML4からのHTML5の差分）</a></li>
 <li><a href="http://momdo.github.io/html-alt-techniques/">HTML5: 有用な代替テキストを提供するためのテクニック</a></li>
 
