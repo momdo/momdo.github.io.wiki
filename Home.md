@@ -25,7 +25,7 @@
 </ul>
 
 <h2 style="font-size:large;">コンタクト</h2>
-<p>Twitter:<a href="https://twitter.com/momdo_">@momdo_</a>が最も反応が良いはずです。日本語訳でおかしな場所を見つけられた場合はメンションを飛ばすか、メールを送る、<a href="https://github.com/momdo/momdo.github.io/issues">issue</a>を立てるなどの方法で連絡していただければ幸いです。</p>
+<p>Twitter:<a href="https://twitter.com/momdo_">@momdo_</a>が最も反応が良いはずです。日本語訳でおかしな場所を見つけられた場合はメンションを飛ばすか、メールを送る、<a href="https://github.com/momdo/momdo.github.io/issues">issue</a>を立てる（日本語で構いません）などの方法で連絡していただければ幸いです。</p>
 
 <h2 style="font-size:large;">Amazonギフト券を送る</h2>
 <p>お金を送って応援したいという方がおられましたら、<a href="https://www.amazon.co.jp/gp/product/B004N3APGO/momdos35xreac-22/ref=nosim">Amazon.co.jp： Amazonギフト券- Eメールタイプ</a>で<code>xmomdo@gmail.com</code>までお待ちしております。</p>
