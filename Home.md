@@ -1,4 +1,6 @@
 #W3C仕様日本語訳置き場Wiki
+[![W3C Document license](http://img.shields.io/badge/license-W3C%20Document-blue.svg)][license]
+[license]: http://momdo.s35.xrea.com/web-html-test/spec/licence.html
 
 <p>W3C仕様の日本語訳置き場。コミットログは<a href="https://github.com/momdo/momdo.github.io">リポジトリー</a>からどうぞ。<a href="http://momdo.s35.xrea.com/web-html-test/index.html">血統の森 web実験小屋</a>から移行中なので、お探しのW3C訳が移行前のサイトにあるかもしれません。</p>
 <h2 style="font-size:large;">HTML5関連</h2>
