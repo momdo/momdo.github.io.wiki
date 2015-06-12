@@ -5,20 +5,20 @@
 <p>W3C仕様の日本語訳置き場。コミットログは<a href="https://github.com/momdo/momdo.github.io">リポジトリー</a>からどうぞ。<a href="http://momdo.s35.xrea.com/web-html-test/index.html">血統の森 web実験小屋</a>から移行中なので、お探しのW3C訳が移行前のサイトにあるかもしれません。</p>
 <h2 style="font-size:large;">HTML5関連</h2>
 <p><a href="https://github.com/momdo/momdo.github.io/wiki/html5/">HTML5のページ</a>に関連情報があります。</p>
-- [W3C HTML 5.0](http://momdo.github.io/html5/Overview.html) ![W3C Recommendation](http://img.shields.io/badge/status-REC-blue.svg) （ウェブ制作者向け記述のみの部分訳）
-- [W3C HTML 5.1](http://momdo.github.io/html51/Overview.html) ![W3C Editor's Draft](http://img.shields.io/badge/status-ED-red.svg) （翻訳追随を放棄）
-- [ARIA in HTML](http://momdo.github.io/html-aria/) ![W3C Working Draft](http://img.shields.io/badge/status-WD-orange.svg) （HTML 5.1のARIAモジュール仕様）
-- [HTML5 Differences from HTML4（HTML4からのHTML5の差分）](http://momdo.github.io/html5-diff/) ![W3C Notes](http://img.shields.io/badge/status-NOTE-blue.svg)
-- [HTML5: 有用な代替テキストを提供するためのテクニック](http://momdo.github.io/html-alt-techniques/) ![W3C Notes](http://img.shields.io/badge/status-NOTE-blue.svg) （HTML5仕様を参照のこと／過去との互換性のためだけに存在。）
+- [W3C HTML 5.0](http://momdo.github.io/html5/Overview.html) ![W3C Recommendation](http://img.shields.io/badge/-REC-blue.svg) （ウェブ制作者向け記述のみの部分訳）
+- [W3C HTML 5.1](http://momdo.github.io/html51/Overview.html) ![W3C Editor's Draft](http://img.shields.io/badge/-ED-red.svg) （翻訳追随を放棄）
+- [ARIA in HTML](http://momdo.github.io/html-aria/) ![W3C Working Draft](http://img.shields.io/badge/-WD-orange.svg) （HTML 5.1のARIAモジュール仕様）
+- [HTML5 Differences from HTML4（HTML4からのHTML5の差分）](http://momdo.github.io/html5-diff/) ![W3C Notes](http://img.shields.io/badge/-NOTE-blue.svg)
+- [HTML5: 有用な代替テキストを提供するためのテクニック](http://momdo.github.io/html-alt-techniques/) ![W3C Notes](http://img.shields.io/badge/-NOTE-blue.svg) （HTML5仕様を参照のこと／過去との互換性のためだけに存在。）
 
 <h2 style="font-size:large;"><abbr title="Accessible Rich Internet Applications">ARIA</abbr>関連</h2>
-- [WAI-ARIA 1.0](http://momdo.github.io/wai-aria/) ![W3C Recommendation](http://img.shields.io/badge/status-REC-blue.svg)
-- [WAI-ARIA 1.1](http://momdo.github.io/wai-aria-1.1/) ![W3C Working Draft](http://img.shields.io/badge/status-WD-orange.svg)
-- [Techniques for WCAG 2.0 ARIAパート](http://momdo.github.io/WCAG20-TECHS_aria.html) ![W3C Notes](http://img.shields.io/badge/status-NOTE-blue.svg)
+- [WAI-ARIA 1.0](http://momdo.github.io/wai-aria/) ![W3C Recommendation](http://img.shields.io/badge/-REC-blue.svg)
+- [WAI-ARIA 1.1](http://momdo.github.io/wai-aria-1.1/) ![W3C Working Draft](http://img.shields.io/badge/-WD-orange.svg)
+- [Techniques for WCAG 2.0 ARIAパート](http://momdo.github.io/WCAG20-TECHS_aria.html) ![W3C Notes](http://img.shields.io/badge/-NOTE-blue.svg)
 <h2 style="font-size:large;">CSS関連</h2>
-- [CSS 2.2](http://momdo.github.io/css2/cover.html) ![W3C Editor's Draft](http://img.shields.io/badge/status-ED-red.svg)
-- [CSS Basic User Interface Module Level 3 (CSS3 UI)](http://momdo.github.io/css-ui/) ![W3C Working Draft](http://img.shields.io/badge/status-WD-orange.svg)
-- [CSS Values and Units Module Level 3](http://momdo.github.io/css3-values/) ![W3C Candidate Recommendation](http://img.shields.io/badge/status-CR-green.svg)
+- [CSS 2.2](http://momdo.github.io/css2/cover.html) ![W3C Editor's Draft](http://img.shields.io/badge/-ED-red.svg)
+- [CSS Basic User Interface Module Level 3 (CSS3 UI)](http://momdo.github.io/css-ui/) ![W3C Working Draft](http://img.shields.io/badge/-WD-orange.svg)
+- [CSS Values and Units Module Level 3](http://momdo.github.io/css3-values/) ![W3C Candidate Recommendation](http://img.shields.io/badge/-CR-green.svg)
 
 <h2 style="font-size:large;">コンタクト</h2>
 <p>Twitter:<a href="https://twitter.com/momdo_">@momdo_</a>が最も反応が良いはずです。日本語訳でおかしな場所を見つけられた場合はメンションを飛ばすか、メールを送る、<a href="https://github.com/momdo/momdo.github.io/issues">issue</a>を立てる（日本語で構いません）などの方法で連絡していただければ幸いです。</p>
