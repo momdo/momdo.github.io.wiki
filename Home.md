@@ -17,6 +17,7 @@
 - [Techniques for WCAG 2.0 ARIAパート](http://momdo.github.io/WCAG20-TECHS_aria.html) ![W3C Notes](http://img.shields.io/badge/-NOTE-blue.svg)
 
 <h2 style="font-size:large;">CSS関連</h2>
+- [CSS Snapshot 2015](http://momdo.github.io/css2/cover.html) ![W3C Editor's Draft](http://img.shields.io/badge/-ED-red.svg)
 - [CSS 2.2](http://momdo.github.io/css2/cover.html) ![W3C Editor's Draft](http://img.shields.io/badge/-ED-red.svg)
 - [CSS Basic User Interface Module Level 3 (CSS3 UI)](http://momdo.github.io/css-ui/) ![W3C Candidate Recommendation](http://img.shields.io/badge/-CR-green.svg)
 - [CSS Values and Units Module Level 3](http://momdo.github.io/css3-values/) ![W3C Candidate Recommendation](http://img.shields.io/badge/-CR-green.svg)
