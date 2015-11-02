@@ -23,7 +23,7 @@
 - [CSS 2.2](http://momdo.github.io/css2/cover.html) ![W3C Editor's Draft](http://img.shields.io/badge/-ED-red.svg)
 - [CSS Basic User Interface Module Level 3 (CSS3 UI)](http://momdo.github.io/css-ui/) ![W3C Candidate Recommendation](http://img.shields.io/badge/-CR-green.svg)
 - [CSS Values and Units Module Level 3](http://momdo.github.io/css3-values/) ![W3C Candidate Recommendation](http://img.shields.io/badge/-CR-green.svg)
-
+- [CSS Text Decoration Module Level 3](http://momdo.github.io/css-text-decor-3/) ![W3C Editor's Draft](http://img.shields.io/badge/-ED-red.svg)
 <h2 style="font-size:large;">コンタクト</h2>
 <p>Twitter:<a href="https://twitter.com/momdo_">@momdo_</a>が最も反応が良いはずです。日本語訳でおかしな場所を見つけられた場合はメンションを飛ばすか、メールを送る、<a href="https://github.com/momdo/momdo.github.io/issues">issue</a>を立てる（日本語で構いません）などの方法で連絡していただければ幸いです。</p>
 
