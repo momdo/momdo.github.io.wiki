@@ -32,8 +32,6 @@
 - プルリクエストを送る
 - メールアドレスにメールを送る
 - Twitterアカウント<a href="https://twitter.com/momdo_">@momdo_</a>にメンションを飛ばす
-- メールアドレスにメールを送る
-
 
 <h2 style="font-size:large;">Amazonギフト券を送る</h2>
 <p>お金を送って応援したいという方がおられましたら、<a href="https://www.amazon.co.jp/gp/product/B004N3APGO/momdos35xreac-22/ref=nosim">Amazon.co.jp： Amazonギフト券- Eメールタイプ</a>で<code>xmomdo@gmail.com</code>までお待ちしております。</p>
