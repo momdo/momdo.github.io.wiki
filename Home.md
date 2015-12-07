@@ -6,7 +6,7 @@
 <h2 style="font-size:large;">HTML5関連</h2>
 <p><a href="https://github.com/momdo/momdo.github.io/wiki/html5/">HTML5のページ</a>に関連情報があります。</p>
 - [W3C HTML 5.0](http://momdo.github.io/html5/Overview.html) ![W3C Recommendation](http://img.shields.io/badge/-REC-blue.svg) （ウェブ制作者向け記述のみの部分訳）
-- [W3C HTML 5.1](http://momdo.github.io/html51/Overview.html) ![W3C Editor's Draft](http://img.shields.io/badge/-ED-red.svg) （[HTML breakup](http://darobin.github.io/breakup/specs/)の動向次第で更新再開）
+- [W3C HTML 5.1](http://momdo.github.io/html51/Overview.html) ![W3C Editor's Draft](http://img.shields.io/badge/-ED-red.svg) （時代遅れの翻訳。<a href="https://github.com/momdo/momdo.github.io/issues/40">issue 40 HTML5.1日本語訳が古い</a>を参照）
 - [ARIA in HTML](http://momdo.github.io/html-aria/) ![W3C Working Draft](http://img.shields.io/badge/-WD-orange.svg) （HTML 5.1のARIAモジュール仕様）
 - [HTML5 Differences from HTML4（HTML4からのHTML5の差分）](http://momdo.github.io/html5-diff/) ![W3C Notes](http://img.shields.io/badge/-NOTE-blue.svg)
 - [ポリグロット・マークアップ：HTML5語彙の堅牢なプロファイル](http://momdo.github.io/html-polyglot/) ![W3C Notes](http://img.shields.io/badge/-NOTE-blue.svg) 
