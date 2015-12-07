@@ -10,7 +10,7 @@
 - [ARIA in HTML](http://momdo.github.io/html-aria/) ![W3C Working Draft](http://img.shields.io/badge/-WD-orange.svg) （HTML 5.1のARIAモジュール仕様）
 - [HTML5 Differences from HTML4（HTML4からのHTML5の差分）](http://momdo.github.io/html5-diff/) ![W3C Notes](http://img.shields.io/badge/-NOTE-blue.svg)
 - [ポリグロット・マークアップ：HTML5語彙の堅牢なプロファイル](http://momdo.github.io/html-polyglot/) ![W3C Notes](http://img.shields.io/badge/-NOTE-blue.svg) 
-- [HTML5: 有用な代替テキストを提供するためのテクニック](http://momdo.github.io/html-alt-techniques/) ![W3C Notes](http://img.shields.io/badge/-NOTE-blue.svg) （HTML5仕様を参照のこと／過去との互換性のためだけに存在。）
+- [HTML5: 有用な代替テキストを提供するためのテクニック](http://momdo.github.io/html-alt-techniques/) ![W3C Notes](http://img.shields.io/badge/-NOTE-blue.svg) （過去との互換性のためだけに存在。／<a href="https://github.com/momdo/momdo.github.io/issues/41">issue 41 原仕様がGitHubで更新されている</a>も参照）
 
 
 <h2 style="font-size:large;"><abbr title="Accessible Rich Internet Applications">ARIA</abbr>関連</h2>
