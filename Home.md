@@ -28,7 +28,7 @@
 
 <h2 style="font-size:large;">コンタクト</h2>
 <p>Twitter:<a href="https://twitter.com/momdo_">@momdo_</a>が最も反応が良いはずです。
-日本語訳でおかしな場所を見つけられた場合、次の方法のいずれかで訳者に報告してもらえると中の人が喜びます。</p>
+上記の日本語訳で、誤字・脱字などのケアレスミス、誤訳、訳文が日本語になっていない、訳者の知識不足から来る誤りなど、おかしな場所を見つけられた場合、次の方法のいずれかで訳者に報告してもらえると中の人が喜びます。</p>
 - <a href="https://github.com/momdo/momdo.github.io/issues">issue</a>を立てる（issueタイトル含め日本語可。中の人としては推奨）
 - プルリクエストを送る
 - メールアドレスにメールを送る
@@ -38,4 +38,4 @@
 <p>お金を送って応援したいという方がおられましたら、<a href="https://www.amazon.co.jp/gp/product/B004N3APGO/momdos35xreac-22/ref=nosim">Amazon.co.jp： Amazonギフト券- Eメールタイプ</a>で<code>xmomdo@gmail.com</code>までお待ちしております。</p>
 
 ##二次著作権について
-訳者のGitHubアカウントに置かれているW3C仕様翻訳物の二次著作権は、特に断りの無い限り、W3C Document Licenseに従うものとします。詳しくは、<a href="http://momdo.s35.xrea.com/web-html-test/spec/licence.html">当サイトのW3C翻訳物について</a>を参照ください。
+訳者のGitHubアカウントに置かれているW3C仕様翻訳物の二次著作権は、特に断りの無い限り、W3C Document Licenseに従うものとします。上記日本語訳に限らず、W3C仕様書の日本語訳の冒頭によくある「W3Cの勧告は英語版のみが正規の仕様です。このサイトの日本語訳は参考に過ぎません。」や「翻訳について、翻訳上の誤りがありえます。」はW3C Document Licenseの要請に基づく記述でもあります。W3C Document Licenseの日本語訳については、<a href="http://momdo.s35.xrea.com/web-html-test/spec/licence.html">当サイトのW3C翻訳物について</a>を参照ください。
