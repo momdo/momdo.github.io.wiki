@@ -1,5 +1,5 @@
 # WHATWG HTML日本語訳Wiki
-<a href="http://momdo.github.io/html/">HTML Standard 日本語訳</a>の補足情報あれやこれや。
+<a href="https://momdo.github.io/html/">HTML Standard 日本語訳</a>の補足情報あれやこれや。
 
 書きかけ。いろいろ必要なものをここに付け足していく予定。
 
