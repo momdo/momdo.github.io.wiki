@@ -15,6 +15,7 @@ Living Standard（原文）が常に更新され続けているため、日本�
 原則として、
 - <a href="https://www.jtf.jp/jp/style_guide/pdf/jtf_style_guide.pdf">JTF日本語標準スタイルガイド 第2.2版</a>
 - <a href="http://www.jtca.org/standardization/katakana_guide_3_20150929.pdf">外来語（カタカナ）表記ガイドライン　第3版</a>
+
 に従うものとする。上記の基準に逸脱する場合は、誤訳とみなす（ただし、このページで例外として列挙している場合を除く）。
 
 
