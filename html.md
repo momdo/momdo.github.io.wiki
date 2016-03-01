@@ -19,6 +19,4 @@ TBD.
 
 
 ## 日本語訳謝辞
-TBD.
-
-HTML5ではWikiで管理し切れてない（比較的最近にissueやらコメントをしてくれた人を載せてない）ので、GitHubで有益なコメント等を付けてくれた人は全員載せる方針で。
+<a href="https://github.com/momdo/momdo.github.io/tree/master/html#%E6%97%A5%E6%9C%AC%E8%AA%9E%E8%A8%B3%E8%AC%9D%E8%BE%9E>README.md</a>にGitHubで有益なコメント等を付けてくれた人は全員載せる方針で。（HTML5ではWikiで管理し切れてない、というか比較的最近にissueやらコメントをしてくれた人を載せてないので、W3C HTML5訳で抜けている名前載せろという方は連絡ください…）
