@@ -9,11 +9,10 @@
 
 ### W3C HTML5関連
 <p><a href="https://github.com/momdo/momdo.github.io/wiki/html5/">HTML5のページ</a>に古い情報があります。</p>
-- [ARIA in HTML](https://momdo.github.io/html-aria/) ![W3C Working Draft](http://img.shields.io/badge/-WD-orange.svg) （HTML 5.1のARIAモジュール仕様）
 
+- [ARIA in HTML](https://momdo.github.io/html-aria/) ![W3C Working Draft](http://img.shields.io/badge/-WD-orange.svg) （HTML 5.1のARIAモジュール仕様）
 - [W3C HTML 5.0](http://momdo.github.io/html5/Overview.html) ![W3C Recommendation](http://img.shields.io/badge/-REC-blue.svg) （ウェブ制作者向け記述のみの部分訳）
 - [W3C HTML 5.1](http://momdo.github.io/html51/Overview.html) ![W3C Editor's Draft](http://img.shields.io/badge/-ED-red.svg) （時代遅れの翻訳。<a href="https://github.com/momdo/momdo.github.io/issues/40">issue 40 HTML5.1日本語訳が古い</a>も参照）
-
 - [HTML5 Differences from HTML4（HTML4からのHTML5の差分）](http://momdo.github.io/html5-diff/) ![W3C Notes](http://img.shields.io/badge/-NOTE-blue.svg)
 - [ポリグロット・マークアップ：HTML5語彙の堅牢なプロファイル](http://momdo.github.io/html-polyglot/) ![W3C Notes](http://img.shields.io/badge/-NOTE-blue.svg) 
 - [HTML5: 有用な代替テキストを提供するためのテクニック](http://momdo.github.io/html-alt-techniques/) ![W3C Notes](http://img.shields.io/badge/-NOTE-blue.svg) （過去との互換性のためだけに存在。／<a href="https://github.com/momdo/momdo.github.io/issues/41">issue 41 原仕様がGitHubで更新されている</a>も参照）
