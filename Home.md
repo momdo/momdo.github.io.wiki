@@ -2,10 +2,11 @@
 [![W3C Document license](http://img.shields.io/badge/license-W3C%20Document-blue.svg)][license]
 [license]: http://momdo.s35.xrea.com/web-html-test/spec/licence.html
 
-<p>W3C仕様の日本語訳置き場。コミットログは<a href="https://github.com/momdo/momdo.github.io">リポジトリー</a>からどうぞ。<a href="http://momdo.s35.xrea.com/web-html-test/index.html">血統の森 web実験小屋</a>にも若干のW3C訳があります（が、メンテナンスしていません）。</p>
-<h2 style="font-size:large;">HTML関連</h2>
-### WHATWG HTML
-<p><a href="https://github.com/momdo/momdo.github.io/wiki/html/">WHATWG HTMLのページ</a>を参照。</p>
+<p>W3C仕様（等）の日本語訳置き場。コミットログは<a href="https://github.com/momdo/momdo.github.io">リポジトリー</a>からどうぞ。<a href="http://momdo.s35.xrea.com/web-html-test/index.html">血統の森 web実験小屋</a>にも若干のW3C訳があります（が、メンテナンスしていません）。</p>
+<h2 style="font-size:large;">WHATWG HTML</h2>
+- [HTML Standard](https://momdo.github.io/html/)  ![Living Standard](http://img.shields.io/badge/-LS-green.svg)
+
+<p><a href="https://github.com/momdo/momdo.github.io/wiki/html/">WHATWG HTMLのページ</a>も参照。</p>
 
 <h2 style="font-size:large;"><abbr title="Accessible Rich Internet Applications">ARIA</abbr>関連</h2>
 - [WAI-ARIA 1.0](https://momdo.github.io/wai-aria/) ![W3C Recommendation](http://img.shields.io/badge/-REC-blue.svg)
@@ -20,8 +21,8 @@
 - [CSS Text Decoration Module Level 3](https://momdo.github.io/css-text-decor-3/) ![W3C Editor's Draft](http://img.shields.io/badge/-ED-red.svg)
 - [CSS Device Adaptation Module Level 1](https://momdo.github.io/css-device-adapt-1/) ![W3C Working Draft](http://img.shields.io/badge/-WD-orange.svg)
 
-### W3C HTML5関連
-<p><a href="https://github.com/momdo/momdo.github.io/wiki/html5/">HTML5のページ</a>に古い情報があります。</p>
+<h2 style="font-size:large;">W3C HTML5関連</h2>
+<p>WHATWG HTMLを優先して参照することを勧めます。また、<a href="https://github.com/momdo/momdo.github.io/wiki/html5/">HTML5のページ</a>に古い情報があります。</p>
 
 - [ARIA in HTML](https://momdo.github.io/html-aria/) ![W3C Working Draft](http://img.shields.io/badge/-WD-orange.svg) （HTML 5.1のARIAモジュール仕様）
 - [W3C HTML 5.0](http://momdo.github.io/html5/Overview.html) ![W3C Recommendation](http://img.shields.io/badge/-REC-blue.svg) （**廃止された仕様**。ウェブ制作者向け記述のみの部分訳）
