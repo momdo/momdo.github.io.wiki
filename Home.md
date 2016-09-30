@@ -29,6 +29,7 @@
 - [HTML5 Differences from HTML4（HTML4からのHTML5の差分）](http://momdo.github.io/html5-diff/) ![W3C Notes](http://img.shields.io/badge/-NOTE-blue.svg)
 - [ポリグロット・マークアップ：HTML5語彙の堅牢なプロファイル](http://momdo.github.io/html-polyglot/) ![W3C Notes](http://img.shields.io/badge/-NOTE-blue.svg) 
 - [HTML5: 有用な代替テキストを提供するためのテクニック](http://momdo.github.io/html-alt-techniques/) ![W3C Notes](http://img.shields.io/badge/-NOTE-blue.svg) （過去との互換性のためだけに存在。／<a href="https://github.com/momdo/momdo.github.io/issues/41">issue 41 原仕様がGitHubで更新されている</a>も参照）
+
 <h2 style="font-size:large;">コンタクト</h2>
 <p>Twitter:<a href="https://twitter.com/momdo_">@momdo_</a>が最も反応が良いはずです。
 上記の日本語訳で、誤字・脱字などのケアレスミス、誤訳、訳文が日本語になっていない、訳者の知識不足から来る誤りなど、おかしな場所を見つけられた場合、次の方法のいずれかで訳者に報告してもらえると中の人が喜びます。</p>
