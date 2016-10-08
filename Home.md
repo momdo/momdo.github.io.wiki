@@ -21,6 +21,9 @@
 - [CSS Text Decoration Module Level 3](https://momdo.github.io/css-text-decor-3/) ![W3C Editor's Draft](http://img.shields.io/badge/-ED-red.svg)
 - [CSS Device Adaptation Module Level 1](https://momdo.github.io/css-device-adapt-1/) ![W3C Working Draft](http://img.shields.io/badge/-WD-orange.svg)
 
+<h2 style="font-size:large;">部分訳</h2>
+- [SVG2 付録D：アクセシビリティーサポート](https://momdo.github.io/TR-fragments/SVG2_access.html) ![W3C Candidate Recommendation](http://img.shields.io/badge/-CR-green.svg)
+
 <h2 style="font-size:large;">W3C HTML5関連</h2>
 <p>WHATWG HTMLを優先して参照することを勧めます。また、<a href="https://github.com/momdo/momdo.github.io/wiki/html5/">HTML5のページ</a>に古い情報があります。</p>
 
