@@ -6,7 +6,7 @@
 書きかけ。いろいろ必要なものをここに付け足していく予定。
 
 ## 翻訳進行状況と方針
-この翻訳は文書のすべてを訳出することを意図しません。<a href="https://html.spec.whatwg.org/multipage/">HTML Living Standard</a>におけるウェブ開発者向けの記述をすべて訳出することを意図します。言い換えると、WHATWGレポジトリーの`source`ファイル中にある、`w-nodev`とマークされてない箇所が当座の目標です（ところが<a href="https://github.com/whatwg/html/issues/2101#issuecomment-264088864">Anneのissueへのコメント</a>によれば、`w-nodev`はメンテナンスされていないようです）。翻訳を開始した2016年2月末時点で更新の止まっている<a href="https://developers.whatwg.org/">developer.whatwg.org</a>が再始動すれば、このドメイン下にある記述のすべてとなります。
+この翻訳は文書のすべてを訳出することを意図しません。<a href="https://html.spec.whatwg.org/multipage/">HTML Living Standard</a>におけるウェブ開発者向けの記述をすべて訳出することを意図します。言い換えると、WHATWGレポジトリーの`source`ファイル中にある、`w-nodev`とマークされてない箇所が当座の目標です（ところが<a href="https://github.com/whatwg/html/issues/2101#issuecomment-264088864">Anneの2016年12月初頭のissueへのコメント</a>によれば、`w-nodev`はメンテナンスされていないようです）。翻訳を開始した2016年2月末時点で更新の止まっている<a href="https://developers.whatwg.org/">developer.whatwg.org</a>が再始動すれば、このドメイン下にある記述のすべてとなります。
 
 - W3C HTML5からの移行は2016年3月1週で完了した。
 - <del>ウェブ開発者向けの記述をすべて訳出するまでの工数は、<a href="https://github.com/momdo/momdo.github.io/issues/64">#64</a>で検討中。</del>
