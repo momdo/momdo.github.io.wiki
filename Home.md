@@ -28,6 +28,7 @@
 <p>WHATWG HTMLを優先して参照することを勧めます。また、<a href="https://github.com/momdo/momdo.github.io/wiki/html5/">HTML5のページ</a>に古い情報があります。</p>
 
 - [ARIA in HTML](https://momdo.github.io/html-aria/) ![W3C Working Draft](http://img.shields.io/badge/-WD-orange.svg) （HTML 5.1のARIAモジュール仕様）
+- [ITS 2.0](http://momdo.github.io/its20/) ![W3C Recommendation](http://img.shields.io/badge/-REC-blue.svg) （Internationalization Tag Set (ITS) Version 2.0）
 - [W3C HTML 5.0](http://momdo.github.io/html5/Overview.html) ![W3C Recommendation](http://img.shields.io/badge/-REC-blue.svg) （**廃止された仕様**。ウェブ制作者向け記述のみの部分訳）
 - [W3C HTML 5.1](http://momdo.github.io/html51/Overview.html) ![W3C Editor's Draft](http://img.shields.io/badge/-ED-red.svg) （**時代遅れの翻訳**。<a href="https://github.com/momdo/momdo.github.io/issues/40">issue 40 HTML5.1日本語訳が古い</a>も参照）
 - [HTML5 Differences from HTML4（HTML4からのHTML5の差分）](http://momdo.github.io/html5-diff/) ![W3C Notes](http://img.shields.io/badge/-NOTE-blue.svg)
