@@ -19,7 +19,7 @@
 - [CSS Snapshot 2017](https://momdo.github.io/css-2017/) ![W3C Note](http://img.shields.io/badge/-NOTE-blue.svg)
 - [CSS Snapshot 2015](https://momdo.github.io/css-2015/) ![W3C Editor's Draft](http://img.shields.io/badge/-ED-red.svg)
 - [CSS 2.2](https://momdo.github.io/css2/Overview.html) ![W3C First Public Working Draft](http://img.shields.io/badge/-FPWD-orange.svg)
-- [CSS Basic User Interface Module Level 3 (CSS3 UI)](https://momdo.github.io/css-ui/) ![W3C Editor's Draft](http://img.shields.io/badge/-ED-red.svg)
+- [CSS Basic User Interface Module Level 3 (CSS3 UI)](https://momdo.github.io/css-ui/) ![W3C Candidate Recommendation](http://img.shields.io/badge/-CR-green.svg)
 - [CSS Values and Units Module Level 3](https://momdo.github.io/css3-values/) ![W3C Candidate Recommendation](http://img.shields.io/badge/-CR-green.svg)
 - [CSS Text Decoration Module Level 3](https://momdo.github.io/css-text-decor-3/) ![W3C Editor's Draft](http://img.shields.io/badge/-ED-red.svg)
 - [CSS Device Adaptation Module Level 1](https://momdo.github.io/css-device-adapt-1/) ![W3C Working Draft](http://img.shields.io/badge/-WD-orange.svg)
