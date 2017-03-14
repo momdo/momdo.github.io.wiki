@@ -26,6 +26,7 @@
 
 <h2 style="font-size:large;">部分訳</h2>
 - [SVG2 付録D：アクセシビリティーサポート](https://momdo.github.io/TR-fragments/SVG2_access.html) ![W3C Candidate Recommendation](http://img.shields.io/badge/-CR-green.svg)
+- [Current Status of Japanese Typography Using Web Technologies](https://momdo.github.io/TR-fragments/SUBM-CSJTUWT-20170102.html) ![W3C Member Submission](http://img.shields.io/badge/-SUBM-blue.svg)
 
 <h2 style="font-size:large;">W3C HTML5関連</h2>
 <p>WHATWG HTMLを優先して参照することを勧めます。また、<a href="https://github.com/momdo/momdo.github.io/wiki/html5/">HTML5のページ</a>に古い情報があります。</p>
