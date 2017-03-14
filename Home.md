@@ -1,14 +1,14 @@
-#W3C仕様日本語訳置き場Wiki
-[![W3C Document license](http://img.shields.io/badge/license-W3C%20Document-blue.svg)][license]
-[license]: http://momdo.s35.xrea.com/web-html-test/spec/licence.html
+# W3C仕様日本語訳置き場Wiki <a href="http://momdo.s35.xrea.com/web-html-test/spec/licence.html">![W3C Document license](http://img.shields.io/badge/license-W3C%20Document-blue.svg)</a>
 
 <p>W3C仕様（等）の日本語訳置き場。コミットログは<a href="https://github.com/momdo/momdo.github.io">リポジトリー</a>からどうぞ。<a href="http://momdo.s35.xrea.com/web-html-test/index.html">血統の森 web実験小屋</a>にも若干のW3C訳があります（が、メンテナンスしていません）。</p>
 <h2 style="font-size:large;">WHATWG HTML</h2>
+
 - [HTML Standard](https://momdo.github.io/html/)  ![Living Standard](http://img.shields.io/badge/-LS-green.svg)
 
 <p><a href="https://github.com/momdo/momdo.github.io/wiki/html/">WHATWG HTMLのページ</a>も参照。</p>
 
 <h2 style="font-size:large;"><abbr title="Accessible Rich Internet Applications">ARIA</abbr>関連</h2>
+
 - [WAI-ARIA 1.0](https://momdo.github.io/wai-aria/) ![W3C Recommendation](http://img.shields.io/badge/-REC-blue.svg)
 - [WAI-ARIA 1.1](https://momdo.github.io/wai-aria-1.1/) ![W3C Working Draft](http://img.shields.io/badge/-WD-orange.svg)
 - [Techniques for WCAG 2.0 ARIAパート](https://momdo.github.io/WCAG20-TECHS_aria.html) ![W3C Notes](http://img.shields.io/badge/-NOTE-blue.svg)
@@ -25,6 +25,7 @@
 - [CSS Device Adaptation Module Level 1](https://momdo.github.io/css-device-adapt-1/) ![W3C Working Draft](http://img.shields.io/badge/-WD-orange.svg)
 
 <h2 style="font-size:large;">部分訳</h2>
+
 - [SVG2 付録D：アクセシビリティーサポート](https://momdo.github.io/TR-fragments/SVG2_access.html) ![W3C Candidate Recommendation](http://img.shields.io/badge/-CR-green.svg)
 - [Current Status of Japanese Typography Using Web Technologies](https://momdo.github.io/TR-fragments/SUBM-CSJTUWT-20170102.html) ![W3C Member Submission](http://img.shields.io/badge/-SUBM-blue.svg)
 
