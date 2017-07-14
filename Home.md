@@ -4,6 +4,7 @@
 <h2 style="font-size:large;">WHATWG HTML</h2>
 
 - [HTML Standard](https://momdo.github.io/html/)  ![Living Standard](http://img.shields.io/badge/-LS-green.svg)
+- [HTML Standard Developer's Edition](https://momdo.github.io/html/dev/) 
 
 <p><a href="https://github.com/momdo/momdo.github.io/wiki/html/">WHATWG HTMLのページ</a>も参照。</p>
 
