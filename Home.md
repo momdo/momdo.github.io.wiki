@@ -11,7 +11,7 @@
 <h2 style="font-size:large;"><abbr title="Accessible Rich Internet Applications">ARIA</abbr>関連</h2>
 
 - [WAI-ARIA 1.0](https://momdo.github.io/wai-aria/) ![W3C Recommendation](http://img.shields.io/badge/-REC-blue.svg)
-- [WAI-ARIA 1.1](https://momdo.github.io/wai-aria-1.1/) ![W3C Working Draft](http://img.shields.io/badge/-WD-orange.svg)
+- [WAI-ARIA 1.1](https://momdo.github.io/wai-aria-1.1/) ![W3C Recommendation](http://img.shields.io/badge/-REC-blue.svg)
 <!-- [Techniques for WCAG 2.0 ARIAパート](https://momdo.github.io/WCAG20-TECHS_aria.html) ![W3C Notes](http://img.shields.io/badge/-NOTE-blue.svg)-->
 
 <h2 style="font-size:large;">CSS関連</h2>
@@ -20,7 +20,7 @@
 - [CSS Snapshot 2017](https://momdo.github.io/css-2017/) ![W3C Note](http://img.shields.io/badge/-NOTE-blue.svg)
 - [CSS Snapshot 2015](https://momdo.github.io/css-2015/) ![W3C Editor's Draft](http://img.shields.io/badge/-ED-red.svg)
 - [CSS 2.2](https://momdo.github.io/css2/Overview.html) ![W3C First Public Working Draft](http://img.shields.io/badge/-FPWD-orange.svg)
-- [CSS Basic User Interface Module Level 3 (CSS3 UI)](https://momdo.github.io/css-ui/) ![W3C Candidate Recommendation](http://img.shields.io/badge/-CR-green.svg)
+- [CSS Basic User Interface Module Level 3 (CSS3 UI)](https://momdo.github.io/css-ui/) ![W3C Proposed Recommendation](http://img.shields.io/badge/-PR-00CCFF.svg)
 - [CSS Values and Units Module Level 3](https://momdo.github.io/css3-values/) ![W3C Candidate Recommendation](http://img.shields.io/badge/-CR-green.svg)
 - [CSS Text Decoration Module Level 3](https://momdo.github.io/css-text-decor-3/) ![W3C Editor's Draft](http://img.shields.io/badge/-ED-red.svg)
 - [CSS Device Adaptation Module Level 1](https://momdo.github.io/css-device-adapt-1/) ![W3C Working Draft](http://img.shields.io/badge/-WD-orange.svg)
