@@ -43,13 +43,12 @@
 - [HTML5: 有用な代替テキストを提供するためのテクニック](http://momdo.github.io/html-alt-techniques/) ![W3C Notes](http://img.shields.io/badge/-NOTE-blue.svg) （**廃止されたノート**／<a href="https://github.com/momdo/momdo.github.io/issues/41">issue 41 原仕様がGitHubで更新されている</a>も参照）
 
 <h2 style="font-size:large;">コンタクト</h2>
-<p>Twitter:<a href="https://twitter.com/momdo_">@momdo_</a>が最も反応が良いはずです。
-上記の日本語訳で、誤字・脱字などのケアレスミス、誤訳、訳文が日本語になっていない、訳者の知識不足から来る誤りなど、おかしな場所を見つけられた場合、次の方法のいずれかで訳者に報告してもらえると中の人が喜びます。</p>
+<p>上記の日本語訳で、誤字・脱字などのケアレスミス、誤訳、訳文が日本語になっていない、訳者の知識不足から来る誤りなど、おかしな場所を見つけられた場合、次の方法のいずれかで訳者に報告してもらえると中の人が喜びます。</p>
 
-- <a href="https://github.com/momdo/momdo.github.io/issues">issue</a>を立てる（issueタイトル含め日本語可。中の人としては推奨）
+- <a href="https://github.com/momdo/momdo.github.io/issues">issue</a>を立てる（issueタイトル含め日本語で大丈夫です。推奨の方法です）
 - プルリクエストを送る
-- メールアドレスにメールを送る
-- Twitterアカウント<a href="https://twitter.com/momdo_">@momdo_</a>にメンションを飛ばす
+- メールアドレスにメールを送る（クローズドで連絡したい場合）
+- Twitterアカウント<a href="https://twitter.com/momdo_">@momdo_</a>にメンションを飛ばす（カジュアルにコメントしたい場合）
 
 <h2 style="font-size:large;">Amazonギフト券を送る</h2>
 <p>お金を送って応援したいという方がおられましたら、<a href="https://www.amazon.co.jp/gp/product/B004N3APGO/momdos35xreac-22/ref=nosim">Amazon.co.jp： Amazonギフト券- Eメールタイプ</a>で<code>xmomdo@gmail.com</code>までお待ちしております。</p>
