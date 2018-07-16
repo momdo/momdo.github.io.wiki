@@ -45,6 +45,7 @@
 <h2 style="font-size:large;">コンタクト</h2>
 <p>Twitter:<a href="https://twitter.com/momdo_">@momdo_</a>が最も反応が良いはずです。
 上記の日本語訳で、誤字・脱字などのケアレスミス、誤訳、訳文が日本語になっていない、訳者の知識不足から来る誤りなど、おかしな場所を見つけられた場合、次の方法のいずれかで訳者に報告してもらえると中の人が喜びます。</p>
+
 - <a href="https://github.com/momdo/momdo.github.io/issues">issue</a>を立てる（issueタイトル含め日本語可。中の人としては推奨）
 - プルリクエストを送る
 - メールアドレスにメールを送る
