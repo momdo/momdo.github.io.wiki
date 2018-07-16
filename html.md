@@ -1,6 +1,4 @@
-# WHATWG HTML日本語訳Wiki
-[![CC0](http://img.shields.io/badge/license-CC0-green.svg)][license]
-[license]: https://creativecommons.org/publicdomain/zero/1.0/deed.ja
+# WHATWG HTML日本語訳Wiki <a href="https://creativecommons.org/licenses/by/4.0/deed.ja">![CC BY 4.0](https://img.shields.io/badge/license-CC%20BY%204.0-green.svg)</a>
 <a href="https://momdo.github.io/html/">HTML Standard 日本語訳</a>の補足情報あれやこれや。
 
 書きかけ。いろいろ必要なものをここに付け足していく予定。
