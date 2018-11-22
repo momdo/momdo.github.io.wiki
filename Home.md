@@ -17,7 +17,9 @@
 <h2 style="font-size:large;">CSS関連</h2>
 <a href="http://vivliostyle.com/ja/samples/">Vivliostyle Viewer</a>でCSS仕様の日本語訳を見ることができます。<a href="http://vivliostyle.github.io/vivliostyle.js/samples/TR/index-ja.html">W3C/IDPF TR日本語翻訳版 on Vivliostyle Viewer</a>もどうぞ。
 
+- [CSS Snapshot 2018](https://momdo.github.io/css-2018/) ![W3C Note](http://img.shields.io/badge/-NOTE-blue.svg)
 - [CSS Snapshot 2017](https://momdo.github.io/css-2017/) ![W3C Note](http://img.shields.io/badge/-NOTE-blue.svg)
+    - [CSS Snapshot 2017 Publication History \- W3C](https://www.w3.org/standards/history/css-2017) によればリタイア扱い
 - [CSS Snapshot 2015](https://momdo.github.io/css-2015/) ![W3C Editor's Draft](http://img.shields.io/badge/-ED-red.svg)
     - [CSS Snapshot 2015 Publication History \- W3C](https://www.w3.org/standards/history/css-2015) によればリタイア扱い
 - [CSS 2.2](https://momdo.github.io/css2/Overview.html) ![W3C First Public Working Draft](http://img.shields.io/badge/-FPWD-orange.svg)
