@@ -13,6 +13,7 @@
 - [WAI-ARIA 1.2](https://momdo.github.io/wai-aria-1.2/) ![W3C First Public Working Draft](http://img.shields.io/badge/-FPWD-orange.svg)
 - [WAI-ARIA 1.1](https://momdo.github.io/wai-aria-1.1/) ![W3C Recommendation](http://img.shields.io/badge/-REC-blue.svg)
 - [WAI-ARIA 1.0](https://momdo.github.io/wai-aria/) ![W3C Recommendation](http://img.shields.io/badge/-REC-blue.svg)
+- [Accessible Name and Description Computation 1\.1](https://momdo.github.io/accname-1.1/) ![W3C Recommendation](http://img.shields.io/badge/-REC-blue.svg)
 
 <h2 style="font-size:large;">CSS関連</h2>
 <a href="http://vivliostyle.com/ja/samples/">Vivliostyle Viewer</a>でCSS仕様の日本語訳を見ることができます。<a href="http://vivliostyle.github.io/vivliostyle.js/samples/TR/index-ja.html">W3C/IDPF TR日本語翻訳版 on Vivliostyle Viewer</a>もどうぞ。
