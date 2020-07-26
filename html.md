@@ -32,4 +32,6 @@ Living Standardという性質上、日本語訳についてもできるだけ�
 
 ## このFAQでは解決しない疑問があります
 
-公式の[HTML Standard FAQ](https://github.com/whatwg/html/blob/master/FAQ.md)や[WHATWG FAQ](https://whatwg.org/faq)を参照してください。
+原文に関しては、HTML Living Standardの関するFAQがあります。公式の[HTML Standard FAQ](https://github.com/whatwg/html/blob/master/FAQ.md)や[WHATWG FAQ](https://whatwg.org/faq)を参照してください。
+
+翻訳に関する質問については、[コンタクト](https://github.com/momdo/momdo.github.io/wiki#%E3%82%B3%E3%83%B3%E3%82%BF%E3%82%AF%E3%83%88)にある方法で訳者に質問ください。
