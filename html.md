@@ -29,3 +29,7 @@ Living Standardという性質上、日本語訳についてもできるだけ�
 上記ウェブ開発者向けについて、英語のままになっている箇所があれば、翻訳リクエストを受け付けます（ただし、翻訳を保証するものではありませんし、たとえ翻訳したとしても、原文が更新されるために英語になってしまう可能性があることはご了承ください）。
 
 また、翻訳について訳がおかしいのでは等の指摘も受け付けています。<a href="https://github.com/momdo/momdo.github.io/issues">Issue</a>を立てるなどして、訳者まで連絡いただければ幸いです。
+
+## このFAQではかいけつしない疑問があります
+
+公式の[HTML Standard FAQ](https://github.com/whatwg/html/blob/master/FAQ.md)や[WHATWG FAQ](https://whatwg.org/faq)を参照してください。
