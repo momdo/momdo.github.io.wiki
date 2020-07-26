@@ -30,6 +30,6 @@ Living Standardという性質上、日本語訳についてもできるだけ�
 
 また、翻訳について訳がおかしいのでは等の指摘も受け付けています。<a href="https://github.com/momdo/momdo.github.io/issues">Issue</a>を立てるなどして、訳者まで連絡いただければ幸いです。
 
-## このFAQではかいけつしない疑問があります
+## このFAQでは解決しない疑問があります
 
 公式の[HTML Standard FAQ](https://github.com/whatwg/html/blob/master/FAQ.md)や[WHATWG FAQ](https://whatwg.org/faq)を参照してください。
