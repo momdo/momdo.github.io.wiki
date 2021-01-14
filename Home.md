@@ -16,7 +16,7 @@ Wikiの<a href="https://github.com/momdo/momdo.github.io/wiki/html/">WHATWG HTML
 
 ## <abbr title="Accessible Rich Internet Applications">ARIA</abbr>関連
 
-- [WAI-ARIA 1.2](https://momdo.github.io/wai-aria-1.2/) ![W3C First Public Working Draft](http://img.shields.io/badge/-FPWD-orange.svg)
+- [WAI-ARIA 1.2](https://momdo.github.io/wai-aria-1.2/) ![W3C Working Draft](http://img.shields.io/badge/-WD-orange.svg)
 - [WAI-ARIA 1.1](https://momdo.github.io/wai-aria-1.1/) ![W3C Recommendation](http://img.shields.io/badge/-REC-blue.svg)
 - [WAI-ARIA 1.0](https://momdo.github.io/wai-aria/) ![W3C Recommendation](http://img.shields.io/badge/-REC-blue.svg)
 - [Accessible Name and Description Computation 1\.1](https://momdo.github.io/accname-1.1/) ![W3C Recommendation](http://img.shields.io/badge/-REC-blue.svg)
@@ -26,6 +26,7 @@ Wikiの<a href="https://github.com/momdo/momdo.github.io/wiki/html/">WHATWG HTML
 
 <a href="http://vivliostyle.com/ja/samples/">Vivliostyle Viewer</a>でCSS仕様の日本語訳を見ることができます。<a href="http://vivliostyle.github.io/vivliostyle.js/samples/TR/index-ja.html">W3C/IDPF TR日本語翻訳版 on Vivliostyle Viewer</a>もどうぞ。
 
+- [CSS Snapshot 2020](https://momdo.github.io/css-2020/) ![W3C Note](http://img.shields.io/badge/-NOTE-blue.svg)
 - [CSS Snapshot 2018](https://momdo.github.io/css-2018/) ![W3C Note](http://img.shields.io/badge/-NOTE-blue.svg)
 - [CSS Snapshot 2017](https://momdo.github.io/css-2017/) ![W3C Note](http://img.shields.io/badge/-NOTE-blue.svg)
     - [CSS Snapshot 2017 Publication History \- W3C](https://www.w3.org/standards/history/css-2017) によればリタイア扱い
