@@ -1,11 +1,11 @@
-# W3C仕様日本語訳置き場Wiki <a href="http://momdo.s35.xrea.com/web-html-test/spec/licence.html">![W3C Document license](http://img.shields.io/badge/license-W3C%20Document-blue.svg)</a>
+# W3C仕様日本語訳置き場Wiki
 
 W3C仕様（等）の日本語訳置き場。コミットログは<a href="https://github.com/momdo/momdo.github.io">リポジトリ</a>からどうぞ。<a href="http://momdo.s35.xrea.com/web-html-test/index.html">血統の森 web実験小屋</a>にも若干のW3C訳があります（が、メンテナンスしていません）。
 
 ## WHATWG HTML
 
 - [HTML Standard](https://momdo.github.io/html/)  ![Living Standard](http://img.shields.io/badge/-LS-green.svg)
-- [HTML Standard Developer's Edition](https://momdo.github.io/html/dev/) 
+- [HTML Standard Developer's Edition](https://momdo.github.io/html/dev/)  ![Living Standard](http://img.shields.io/badge/-LS-green.svg)
 
 Wikiの<a href="https://github.com/momdo/momdo.github.io/wiki/html/">WHATWG HTML</a>も参照ください。
 
@@ -24,14 +24,8 @@ Wikiの<a href="https://github.com/momdo/momdo.github.io/wiki/html/">WHATWG HTML
 
 ## CSS関連
 
-<a href="http://vivliostyle.com/ja/samples/">Vivliostyle Viewer</a>でCSS仕様の日本語訳を見ることができます。<a href="http://vivliostyle.github.io/vivliostyle.js/samples/TR/index-ja.html">W3C/IDPF TR日本語翻訳版 on Vivliostyle Viewer</a>もどうぞ。
-
 - [CSS Snapshot 2020](https://momdo.github.io/css-2020/) ![W3C Note](http://img.shields.io/badge/-NOTE-blue.svg)
 - [CSS Snapshot 2018](https://momdo.github.io/css-2018/) ![W3C Note](http://img.shields.io/badge/-NOTE-blue.svg)
-- [CSS Snapshot 2017](https://momdo.github.io/css-2017/) ![W3C Note](http://img.shields.io/badge/-NOTE-blue.svg)
-    - [CSS Snapshot 2017 Publication History \- W3C](https://www.w3.org/standards/history/css-2017) によればリタイア扱い
-- [CSS Snapshot 2015](https://momdo.github.io/css-2015/) ![W3C Editor's Draft](http://img.shields.io/badge/-ED-red.svg)
-    - [CSS Snapshot 2015 Publication History \- W3C](https://www.w3.org/standards/history/css-2015) によればリタイア扱い
 - [CSS 2.2](https://momdo.github.io/css2/Overview.html) ![W3C First Public Working Draft](http://img.shields.io/badge/-FPWD-orange.svg)
 - [CSS Basic User Interface Module Level 3 (CSS3 UI)](https://momdo.github.io/css-ui/) ![W3C Recommendation](http://img.shields.io/badge/-REC-blue.svg)
 - [CSS Values and Units Module Level 3](https://momdo.github.io/css3-values/) ![W3C Candidate Recommendation](http://img.shields.io/badge/-CR-green.svg)
@@ -43,15 +37,26 @@ Wikiの<a href="https://github.com/momdo/momdo.github.io/wiki/html/">WHATWG HTML
 - [SVG2 付録D：アクセシビリティーサポート](https://momdo.github.io/TR-fragments/SVG2_access.html) ![W3C Candidate Recommendation](http://img.shields.io/badge/-CR-green.svg)
 - [Current Status of Japanese Typography Using Web Technologies](https://momdo.github.io/TR-fragments/SUBM-CSJTUWT-20170102.html) ![W3C Member Submission](http://img.shields.io/badge/-SUBM-blue.svg)
 
-## W3C HTML5関連（歴史的）
+## 歴史的なW3C文書
 
-W3C HTMLは時代遅れの文書です。代わりにWHATWG HTMLを参照します。また、Wikiの<a href="https://github.com/momdo/momdo.github.io/wiki/html5/">HTML5</a>のページに古い情報があります。
+このセクションにあるものは、翻訳当時は有用であったものもありますが、現在では時代遅れの文書です。歴史的な意味しかありません。
 
-- [W3C HTML 5.0](http://momdo.github.io/html5/Overview.html) ![W3C Recommendation](https://img.shields.io/badge/-SPSD-000000.svg) （**廃止された仕様**。ウェブ制作者向け記述のみの部分訳）
-- [W3C HTML 5.1](http://momdo.github.io/html51/Overview.html) ![W3C Editor's Draft](http://img.shields.io/badge/-ED-red.svg) （**時代遅れの翻訳**。<a href="https://github.com/momdo/momdo.github.io/issues/40">issue 40 HTML5.1日本語訳が古い</a>も参照）
+### W3C HTML5関連
+
+Wikiの<a href="https://github.com/momdo/momdo.github.io/wiki/html5/">HTML5</a>のページにも古い情報があります。
+
+- [W3C HTML 5.0](http://momdo.github.io/html5/Overview.html) ![W3C Recommendation](https://img.shields.io/badge/-SPSD-black.svg)
+- [W3C HTML 5.1](http://momdo.github.io/html51/Overview.html) ![W3C Editor's Draft](http://img.shields.io/badge/-ED-red.svg) 
 - [HTML5 Differences from HTML4（HTML4からのHTML5の差分）](http://momdo.github.io/html5-diff/) ![W3C Notes](http://img.shields.io/badge/-NOTE-blue.svg)
-- [ポリグロット・マークアップ：HTML5語彙の堅牢なプロファイル](http://momdo.github.io/html-polyglot/) ![W3C Notes](http://img.shields.io/badge/-NOTE-blue.svg) （事実上**廃止されたノート**）
-- [HTML5: 有用な代替テキストを提供するためのテクニック](http://momdo.github.io/html-alt-techniques/) ![W3C Notes](http://img.shields.io/badge/-NOTE-blue.svg) （**廃止されたノート**／<a href="https://github.com/momdo/momdo.github.io/issues/41">issue 41 原仕様がGitHubで更新されている</a>も参照）
+- [ポリグロット・マークアップ：HTML5語彙の堅牢なプロファイル](http://momdo.github.io/html-polyglot/) ![W3C Notes](http://img.shields.io/badge/-NOTE-blue.svg) 
+- [HTML5: 有用な代替テキストを提供するためのテクニック](http://momdo.github.io/html-alt-techniques/) ![W3C Notes](http://img.shields.io/badge/-NOTE-blue.svg) 
+
+### CSS関連
+
+- [CSS Snapshot 2017](https://momdo.github.io/css-2017/) ![W3C Note](http://img.shields.io/badge/-NOTE-blue.svg)
+    - [CSS Snapshot 2017 Publication History \- W3C](https://www.w3.org/standards/history/css-2017) によればリタイア扱い
+- [CSS Snapshot 2015](https://momdo.github.io/css-2015/) ![W3C Editor's Draft](http://img.shields.io/badge/-ED-red.svg)
+    - [CSS Snapshot 2015 Publication History \- W3C](https://www.w3.org/standards/history/css-2015) によればリタイア扱い
 
 ## コンタクト
 
