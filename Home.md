@@ -1,6 +1,6 @@
 # W3C仕様日本語訳置き場Wiki
 
-W3C仕様（等）の日本語訳置き場。コミットログは<a href="https://github.com/momdo/momdo.github.io">リポジトリ</a>からどうぞ。<a href="http://momdo.s35.xrea.com/web-html-test/index.html">血統の森 web実験小屋</a>にも若干のW3C訳があります（が、メンテナンスしていません）。
+W3C仕様（等）の日本語訳置き場。コミットログは<a href="https://github.com/momdo/momdo.github.io">リポジトリ</a>からどうぞ。
 
 ## WHATWG HTML
 
@@ -31,6 +31,13 @@ Wikiの<a href="https://github.com/momdo/momdo.github.io/wiki/html/">WHATWG HTML
 - [CSS Values and Units Module Level 3](https://momdo.github.io/css3-values/) ![W3C Candidate Recommendation](http://img.shields.io/badge/-CR-green.svg)
 - [CSS Text Decoration Module Level 3](https://momdo.github.io/css-text-decor-3/) ![W3C Candidate Recommendation](http://img.shields.io/badge/-CR-green.svg)
 - [CSS Device Adaptation Module Level 1](https://momdo.github.io/css-device-adapt-1/) ![W3C Working Draft](http://img.shields.io/badge/-WD-orange.svg)
+
+### XREAにあるもの
+
+以下のものはGitHubに移管していない翻訳です。
+
+- [CSS 2.1](http://momdo.s35.xrea.com/web-html-test/spec/CSS21/cover.html) ![W3C Recommendation](http://img.shields.io/badge/-REC-blue.svg)
+- [CSS Namespaces Module Level 3](http://momdo.s35.xrea.com/web-html-test/spec/REC-css-namespaces-3-20140320.html) ![W3C Recommendation](http://img.shields.io/badge/-REC-blue.svg)
 
 ## 部分訳
 
