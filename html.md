@@ -13,6 +13,8 @@
 
 W3CとWHATWGの両者が協議した結果、2019年の5月に、W3Cはそれまでに勧告していたHTMLの仕様とその関連文書をすべて廃止し、WHATWGのHTMLに一本化することを発表しました。（<a href="https://www.w3.org/blog/2019/05/w3c-and-whatwg-to-work-together-to-advance-the-open-web-platform/">参考W3C Blog記事</a>）
 
+[HTML Review Draft — Published 29 January 2020](https://html.spec.whatwg.org/review-drafts/2020-01/)がレビュードラフトとしてW3C Recommendationとなったことで、W3Cから発行されたすべてのHTML仕様はSuperseded Recommendationと呼ばれるステータスとなり廃止されました。
+
 したがって、WHATWG HTMLが唯一の参照すべきHTML仕様です。
 
 ## Living Standardとはどういうステータスですか？
@@ -27,8 +29,6 @@ W3CであればW3Cの文書プロセスに従って、Recommendation（勧告）
 https://html.spec.whatwg.org/commit-snapshots/ から特定のコミットを参照できます。
 
 もっと大まかには、[レビュードラフト](https://html.spec.whatwg.org/review-drafts/)を参照できます。
-
-なお、[HTML Review Draft — Published 29 January 2020](https://html.spec.whatwg.org/review-drafts/2020-01/)はレビュードラフトとして初のW3C Recommendationとなります。
 
 ## 日本語訳は常に最新の状態ですか？
 Living Standardという性質上、日本語訳についてもできるだけ最新の状態を維持したいと考えていますが、全自動の更新システムを整えてないので、更新に時差が出てしまいます。
