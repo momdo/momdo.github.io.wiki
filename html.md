@@ -1,6 +1,10 @@
 # WHATWG HTML日本語訳Wiki
 <a href="https://momdo.github.io/html/">HTML Standard 日本語訳</a>の補足情報というか、頻出しそうなFAQです。
 
+## これはHTML5ですか？
+
+一口に言えば：はい。（[1\.2 これはHTML5か？](https://momdo.github.io/html/introduction.html#is-this-html5?)）
+
 ## なぜW3CではなくWHATWGのHTML仕様なのですか？
 
 もともと、「HTML5」はWHATWGが主導して策定していたものでした。W3Cと共同で策定していた時期もありましたが、勧告を出したいW3Cと、仕様を更新し続けたいWHATWGの方針の違いにより、それぞれが独自に仕様の策定を行っていました。（仕様の<a href="https://momdo.github.io/html/introduction.html#history-2">1.6 歴史</a>も参照）
@@ -17,6 +21,14 @@ W3CであればW3Cの文書プロセスに従って、Recommendation（勧告）
 しかし、現実問題として、勧告文書にtypoがあったり、新しい機能を追加したり、ということが起こりえます。
 
 これを解消する一つの方策がLiving Standardです。これは、バージョンを設けず、1つの文書を更新し続けるものです。つまり、https://html.spec.whatwg.org/multipage/ は常に最新の仕様であり続けます。
+
+## いろいろあって、原文の特定時点のスナップショットを参照したいのですが。
+
+https://html.spec.whatwg.org/commit-snapshots/ から特定のコミットを参照できます。
+
+もっと大まかには、[レビュードラフト](https://html.spec.whatwg.org/review-drafts/)を参照できます。
+
+なお、[HTML Review Draft — Published 29 January 2020](https://html.spec.whatwg.org/review-drafts/2020-01/)はレビュードラフトとして初のW3C Recommendationとなります。
 
 ## 日本語訳は常に最新の状態ですか？
 Living Standardという性質上、日本語訳についてもできるだけ最新の状態を維持したいと考えていますが、全自動の更新システムを整えてないので、更新に時差が出てしまいます。
