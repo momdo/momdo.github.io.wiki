@@ -4,19 +4,19 @@ W3C仕様（等）の日本語訳置き場。コミットログは<a href="https
 
 ## WHATWG HTML
 
-- [HTML Standard](https://momdo.github.io/html/)  ![Living Standard](http://img.shields.io/badge/-LS-green.svg)
-- [HTML Standard Developer's Edition](https://momdo.github.io/html/dev/)  ![Living Standard](http://img.shields.io/badge/-LS-green.svg)
+- [HTML Standard](https://momdo.github.io/html/)  ![Living Standard](http://img.shields.io/badge/-LS-brightgreen.svg)
+- [HTML Standard Developer's Edition](https://momdo.github.io/html/dev/)  ![Living Standard](http://img.shields.io/badge/-LS-brightgreen.svg)
 
 Wikiの<a href="https://github.com/momdo/momdo.github.io/wiki/html/">WHATWG HTML</a>も参照ください。
 
 ### HTML関連文書
 
-- [ARIA in HTML](https://momdo.github.io/html-aria/) ![W3C Working Draft](http://img.shields.io/badge/-WD-orange.svg) （HTMLに使用できるARIAを記した著者向け文書）
+- [ARIA in HTML](https://momdo.github.io/html-aria/) ![W3C Working Draft](http://img.shields.io/badge/-REC-blue.svg) （HTMLに使用できるARIAを記した著者向け文書）
 - [ITS 2.0](http://momdo.github.io/its20/) ![W3C Recommendation](http://img.shields.io/badge/-REC-blue.svg) （Internationalization Tag Set (ITS) Version 2.0）
 
 ## <abbr title="Accessible Rich Internet Applications">ARIA</abbr>関連
 
-- [WAI-ARIA 1.2](https://momdo.github.io/wai-aria-1.2/) ![W3C Working Draft](http://img.shields.io/badge/-WD-orange.svg)
+- [WAI-ARIA 1.2](https://momdo.github.io/wai-aria-1.2/) ![W3C Candidate Recommendation Draft](http://img.shields.io/badge/-CRD-green.svg)
 - [WAI-ARIA 1.1](https://momdo.github.io/wai-aria-1.1/) ![W3C Recommendation](http://img.shields.io/badge/-REC-blue.svg)
 - [WAI-ARIA 1.0](https://momdo.github.io/wai-aria/) ![W3C Recommendation](http://img.shields.io/badge/-REC-blue.svg)
 - [Accessible Name and Description Computation 1\.1](https://momdo.github.io/accname-1.1/) ![W3C Recommendation](http://img.shields.io/badge/-REC-blue.svg)
@@ -25,8 +25,7 @@ Wikiの<a href="https://github.com/momdo/momdo.github.io/wiki/html/">WHATWG HTML
 
 ## CSS関連
 
-- [CSS Snapshot 2020](https://momdo.github.io/css-2020/) ![W3C Note](http://img.shields.io/badge/-NOTE-blue.svg)
-- [CSS Snapshot 2018](https://momdo.github.io/css-2018/) ![W3C Note](http://img.shields.io/badge/-NOTE-blue.svg)
+- [CSS Snapshot 2021](https://momdo.github.io/css-2021/) ![W3C Note](http://img.shields.io/badge/-NOTE-blue.svg)
 - [CSS 2.2](https://momdo.github.io/css2/Overview.html) ![W3C First Public Working Draft](http://img.shields.io/badge/-FPWD-orange.svg)
 - [CSS Basic User Interface Module Level 3 (CSS3 UI)](https://momdo.github.io/css-ui/) ![W3C Recommendation](http://img.shields.io/badge/-REC-blue.svg)
 - [CSS Values and Units Module Level 3](https://momdo.github.io/css3-values/) ![W3C Candidate Recommendation](http://img.shields.io/badge/-CR-green.svg)
@@ -61,10 +60,10 @@ Wikiの<a href="https://github.com/momdo/momdo.github.io/wiki/html5/">HTML5</a>�
 
 ### CSS関連
 
+- [CSS Snapshot 2020](https://momdo.github.io/css-2020/) ![W3C Note](http://img.shields.io/badge/-NOTE-blue.svg)
+- [CSS Snapshot 2018](https://momdo.github.io/css-2018/) ![W3C Note](http://img.shields.io/badge/-NOTE-blue.svg)
 - [CSS Snapshot 2017](https://momdo.github.io/css-2017/) ![W3C Note](http://img.shields.io/badge/-NOTE-blue.svg)
-    - [CSS Snapshot 2017 Publication History \- W3C](https://www.w3.org/standards/history/css-2017) によればリタイア扱い
 - [CSS Snapshot 2015](https://momdo.github.io/css-2015/) ![W3C Editor's Draft](http://img.shields.io/badge/-ED-red.svg)
-    - [CSS Snapshot 2015 Publication History \- W3C](https://www.w3.org/standards/history/css-2015) によればリタイア扱い
 
 ## コンタクト
 
