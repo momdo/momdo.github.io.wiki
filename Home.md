@@ -78,8 +78,8 @@ Wikiの<a href="https://github.com/momdo/momdo.github.io/wiki/html5/">HTML5</a>�
 
 ## 訳者を応援する
 
-- [HTML解体新書 仕様から紐解く本格入門](https://www.amazon.co.jp/dp/4862465277?tag=momdos35xreac-22&linkCode=osi&th=1&psc=1)という書籍を2022年4月に[@bakera](https://github.com/bakera)との共著で刊行していますので、購入いただけると喜びます（リンクはAmazonアソシエイトです）。
-- もっと直接的に応援したいという奇特な方がおられましたら、<a href="https://www.amazon.co.jp/gp/product/B004N3APGO/momdos35xreac-22/ref=nosim">Amazon.co.jp： Amazonギフト券- Eメールタイプ</a>で`xmomdo@gmail.com`までお待ちしております。
+[HTML解体新書 仕様から紐解く本格入門](https://www.amazon.co.jp/dp/4862465277?tag=momdos35xreac-22&linkCode=osi&th=1&psc=1)という書籍を2022年4月に[@bakera](https://github.com/bakera)との共著で刊行していますので、購入いただけると喜びます（リンクはAmazonアソシエイトです）。
+<!-- もっと直接的に応援したいという奇特な方がおられましたら、<a href="https://www.amazon.co.jp/gp/product/B004N3APGO/momdos35xreac-22/ref=nosim">Amazon.co.jp： Amazonギフト券- Eメールタイプ</a>で`xmomdo@gmail.com`までお待ちしております。-->
 
 ## 二次著作権について
 
