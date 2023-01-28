@@ -32,7 +32,6 @@ Wikiの<a href="https://github.com/momdo/momdo.github.io/wiki/html/">WHATWG HTML
 - [CSS Basic User Interface Module Level 3 (CSS3 UI)](https://momdo.github.io/css-ui/) ![W3C Recommendation](http://img.shields.io/badge/-REC-blue.svg)
 - [CSS Values and Units Module Level 3](https://momdo.github.io/css3-values/) ![W3C Candidate Recommendation](http://img.shields.io/badge/-CR-green.svg)
 - [CSS Text Decoration Module Level 3](https://momdo.github.io/css-text-decor-3/) ![W3C Candidate Recommendation](http://img.shields.io/badge/-CR-green.svg)
-- [CSS Device Adaptation Module Level 1](https://momdo.github.io/css-device-adapt-1/) ![W3C Working Draft](http://img.shields.io/badge/-WD-orange.svg)
 
 ### XREAにあるもの
 
@@ -66,6 +65,7 @@ Wikiの<a href="https://github.com/momdo/momdo.github.io/wiki/html5/">HTML5</a>�
 - [CSS Snapshot 2018](https://momdo.github.io/css-2018/) ![W3C Note](http://img.shields.io/badge/-NOTE-blue.svg)
 - [CSS Snapshot 2017](https://momdo.github.io/css-2017/) ![W3C Note](http://img.shields.io/badge/-NOTE-blue.svg)
 - [CSS Snapshot 2015](https://momdo.github.io/css-2015/) ![W3C Editor's Draft](http://img.shields.io/badge/-ED-red.svg)
+- [CSS Device Adaptation Module Level 1](https://momdo.github.io/css-device-adapt-1/) ![W3C Working Draft](http://img.shields.io/badge/-WD-orange.svg)（css-viewportにリネームされたこともあり、メンテナンスを終了）
 
 ## コンタクト
 
