@@ -31,7 +31,7 @@ Wikiの<a href="https://github.com/momdo/momdo.github.io/wiki/html/">WHATWG HTML
 - [CSS 2.2](https://momdo.github.io/css2/Overview.html) ![W3C First Public Working Draft](http://img.shields.io/badge/-FPWD-orange.svg)
 - [CSS Basic User Interface Module Level 3 (CSS3 UI)](https://momdo.github.io/css-ui/) ![W3C Recommendation](http://img.shields.io/badge/-REC-blue.svg)
 - [CSS Values and Units Module Level 3](https://momdo.github.io/css3-values/) ![W3C Candidate Recommendation](http://img.shields.io/badge/-CR-green.svg)
-- [CSS Text Decoration Module Level 3](https://momdo.github.io/css-text-decor-3/) ![W3C Candidate Recommendation](http://img.shields.io/badge/-CR-green.svg)
+- [CSS Text Decoration Module Level 3](https://momdo.github.io/css-text-decor-3/) ![W3C Candidate Recommendation](http://img.shields.io/badge/-CRD-green.svg)
 
 ### XREAにあるもの
 
