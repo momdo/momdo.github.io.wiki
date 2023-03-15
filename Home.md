@@ -46,6 +46,9 @@ Wikiの<a href="https://github.com/momdo/momdo.github.io/wiki/html/">WHATWG HTML
 - [SVG2 付録D：アクセシビリティーサポート](https://momdo.github.io/TR-fragments/SVG2_access.html) ![W3C Candidate Recommendation](http://img.shields.io/badge/-CR-green.svg)
 - [Current Status of Japanese Typography Using Web Technologies](https://momdo.github.io/TR-fragments/SUBM-CSJTUWT-20170102.html) ![W3C Member Submission](http://img.shields.io/badge/-SUBM-blue.svg)
 
+番外：[認知障害や学習障害のある方がコンテンツを利用できるようにする（Making Content Usable for People with Cognitive and Learning Disabilities）](https://momdo.github.io/TR-fragments/ED-coga-usable-20210921.html)
+ 
+
 ## 歴史的なW3C文書
 
 このセクションにあるものは、翻訳当時は有用であったものもありますが、現在では時代遅れの文書です。歴史的な意味しかありません。
