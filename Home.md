@@ -26,7 +26,7 @@ Wikiの<a href="https://github.com/momdo/momdo.github.io/wiki/html/">WHATWG HTML
 
 ## CSS関連
 
-- [CSS Snapshot 2023](https://momdo.github.io/css-2022/) ![W3C Note](http://img.shields.io/badge/-DNOTE-blue.svg)
+- [CSS Snapshot 2023](https://momdo.github.io/css-2023/) ![W3C Note](http://img.shields.io/badge/-DNOTE-blue.svg)
 - [CSS Snapshot 2022](https://momdo.github.io/css-2022/) ![W3C Note](http://img.shields.io/badge/-DNOTE-blue.svg)
 - [CSS Snapshot 2021](https://momdo.github.io/css-2021/) ![W3C Note](http://img.shields.io/badge/-NOTE-blue.svg)
 - [CSS 2.2](https://momdo.github.io/css2/Overview.html) ![W3C First Public Working Draft](http://img.shields.io/badge/-FPWD-orange.svg)
