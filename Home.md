@@ -16,6 +16,7 @@ Wikiの<a href="https://github.com/momdo/momdo.github.io/wiki/html/">WHATWG HTML
 
 ## <abbr title="Accessible Rich Internet Applications">ARIA</abbr>関連
 
+- [WAI-ARIA 1.3](https://momdo.github.io/wai-aria-1.3/) ![W3C First Public Working Draft](http://img.shields.io/badge/-FPWD-orange.svg)
 - [WAI-ARIA 1.2](https://momdo.github.io/wai-aria-1.2/) ![W3C Recommendation](http://img.shields.io/badge/-REC-blue.svg)
 - [WAI-ARIA 1.1](https://momdo.github.io/wai-aria-1.1/) ![W3C Recommendation](http://img.shields.io/badge/-REC-blue.svg)
 - [WAI-ARIA 1.0](https://momdo.github.io/wai-aria/) ![W3C Recommendation](http://img.shields.io/badge/-REC-blue.svg)
