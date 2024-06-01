@@ -20,6 +20,7 @@ Wikiの<a href="https://github.com/momdo/momdo.github.io/wiki/html/">WHATWG HTML
 - [WAI-ARIA 1.2](https://momdo.github.io/wai-aria-1.2/) ![W3C Recommendation](http://img.shields.io/badge/-REC-blue.svg)
 - [WAI-ARIA 1.1](https://momdo.github.io/wai-aria-1.1/) ![W3C Recommendation](http://img.shields.io/badge/-REC-blue.svg)
 - [WAI-ARIA 1.0](https://momdo.github.io/wai-aria/) ![W3C Recommendation](http://img.shields.io/badge/-REC-blue.svg)
+- [Accessible Name and Description Computation 1\.2](https://momdo.github.io/accname-1.2/) ![W3C Working Draft](http://img.shields.io/badge/-WD-orange.svg)
 - [Accessible Name and Description Computation 1\.1](https://momdo.github.io/accname-1.1/) ![W3C Recommendation](http://img.shields.io/badge/-REC-blue.svg)
 - [WAI-ARIA Graphics Module](https://momdo.github.io/graphics-aria-1.0/) ![W3C Recommendation](http://img.shields.io/badge/-REC-blue.svg)
 - [Digital Publishing WAI\-ARIA Module 1\.1](https://momdo.github.io/dpub-aria-1.1/) ![W3C Candidate Recommendation](http://img.shields.io/badge/-CR-green.svg)
