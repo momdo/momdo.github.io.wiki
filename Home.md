@@ -44,13 +44,12 @@ Wikiの<a href="https://github.com/momdo/momdo.github.io/wiki/html/">WHATWG HTML
 - [CSS 2.1](http://momdo.s35.xrea.com/web-html-test/spec/CSS21/cover.html) ![W3C Recommendation](http://img.shields.io/badge/-REC-blue.svg)
 - [CSS Namespaces Module Level 3](http://momdo.s35.xrea.com/web-html-test/spec/REC-css-namespaces-3-20140320.html) ![W3C Recommendation](http://img.shields.io/badge/-REC-blue.svg)
 
-## 部分訳
+## 部分訳等
 
 - [SVG2 付録D：アクセシビリティーサポート](https://momdo.github.io/TR-fragments/SVG2_access.html) ![W3C Candidate Recommendation](http://img.shields.io/badge/-CR-green.svg)
 - [Current Status of Japanese Typography Using Web Technologies](https://momdo.github.io/TR-fragments/SUBM-CSJTUWT-20170102.html) ![W3C Member Submission](http://img.shields.io/badge/-SUBM-blue.svg)
-
-番外：[認知障害や学習障害のある方がコンテンツを利用できるようにする（Making Content Usable for People with Cognitive and Learning Disabilities）](https://momdo.github.io/TR-fragments/ED-coga-usable-20210921.html)
- 
+- 番外：[認知障害や学習障害のある方がコンテンツを利用できるようにする（Making Content Usable for People with Cognitive and Learning Disabilities）](https://momdo.github.io/TR-fragments/ED-coga-usable-20210921.html)
+- [Explainer for W3C Accessibility Guidelines \(WCAG\) 3\.0 日本語訳](https://momdo.github.io/wcag-3.0-explainer/) ![[W3C Group Draft Note](https://www.w3.org/standards/types#DNOTE)](http://img.shields.io/badge/-DNOTE-blue.svg)
 
 ## 歴史的なW3C文書
 
