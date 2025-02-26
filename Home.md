@@ -66,13 +66,16 @@ Wikiの<a href="https://github.com/momdo/momdo.github.io/wiki/html5/">HTML5</a>�
 
 ### CSS関連
 
+- [CSS Device Adaptation Module Level 1](https://momdo.github.io/css-device-adapt-1/) ![W3C Working Draft](http://img.shields.io/badge/-WD-orange.svg)（css-viewportにリネームされたこともあり、翻訳メンテナンスを終了）
+
+### 以前のCSS Snapshot
+
 - [CSS Snapshot 2022](https://momdo.github.io/css-2022/) ![W3C Draft Note](http://img.shields.io/badge/-DNOTE-blue.svg)
 - [CSS Snapshot 2021](https://momdo.github.io/css-2021/) ![W3C Note](http://img.shields.io/badge/-NOTE-blue.svg)
 - [CSS Snapshot 2020](https://momdo.github.io/css-2020/) ![W3C Note](http://img.shields.io/badge/-NOTE-blue.svg)
 - [CSS Snapshot 2018](https://momdo.github.io/css-2018/) ![W3C Note](http://img.shields.io/badge/-NOTE-blue.svg)
 - [CSS Snapshot 2017](https://momdo.github.io/css-2017/) ![W3C Note](http://img.shields.io/badge/-NOTE-blue.svg)
 - [CSS Snapshot 2015](https://momdo.github.io/css-2015/) ![W3C Editor's Draft](http://img.shields.io/badge/-ED-red.svg)
-- [CSS Device Adaptation Module Level 1](https://momdo.github.io/css-device-adapt-1/) ![W3C Working Draft](http://img.shields.io/badge/-WD-orange.svg)（css-viewportにリネームされたこともあり、翻訳メンテナンスを終了）
 
 ## コンタクト
 
