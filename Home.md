@@ -49,7 +49,7 @@ Wikiの<a href="https://github.com/momdo/momdo.github.io/wiki/html/">WHATWG HTML
 - [Current Status of Japanese Typography Using Web Technologies](https://momdo.github.io/TR-fragments/SUBM-CSJTUWT-20170102.html) ![W3C Member Submission](http://img.shields.io/badge/-SUBM-blue.svg)
 - [Explainer for W3C Accessibility Guidelines \(WCAG\) 3\.0](https://momdo.github.io/wcag-3.0-explainer/) ![[W3C Group Draft Note](https://www.w3.org/standards/types#DNOTE)](http://img.shields.io/badge/-DNOTE-blue.svg)
 - [解説書 達成基準 1.4.10: リフロー \[私家訳\]](https://ss1.xrea.com/momdo.s35.xrea.com/web-html-test/spec/temp-wcag22-understanding/reflow.html)
-  - WAIC[WCAG 2.2 解説書](https://waic.jp/translations/WCAG22/Understanding/)が更新されたら削除。
+  - XREAに設置したもの。WAIC [WCAG 2.2 解説書](https://waic.jp/translations/WCAG22/Understanding/)が更新されたら削除。
 
 ## 歴史的なW3C文書
 
