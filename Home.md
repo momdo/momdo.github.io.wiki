@@ -64,7 +64,7 @@ Wikiの<a href="https://github.com/momdo/momdo.github.io/wiki/html5/">HTML5</a>�
 - [W3C HTML 5.1](http://momdo.github.io/html51/Overview.html) ![W3C Editor's Draft](http://img.shields.io/badge/-ED-red.svg) 
 - [HTML5 Differences from HTML4（HTML4からのHTML5の差分）](http://momdo.github.io/html5-diff/) ![W3C Notes](http://img.shields.io/badge/-NOTE-blue.svg)
 - [ポリグロット・マークアップ：HTML5語彙の堅牢なプロファイル](http://momdo.github.io/html-polyglot/) ![W3C Notes](http://img.shields.io/badge/-NOTE-blue.svg) 
-- [HTML5: 有用な代替テキストを提供するためのテクニック](http://momdo.github.io/html-alt-techniques/) ![W3C Notes](http://img.shields.io/badge/-NOTE-blue.svg) 
+- [HTML5: 有用な代替テキストを提供するためのテクニック](http://momdo.github.io/html-alt-techniques/) ![W3C Notes](http://img.shields.io/badge/-NOTE-black.svg) 
 
 ### CSS関連
 
