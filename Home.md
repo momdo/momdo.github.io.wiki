@@ -96,6 +96,6 @@ Wikiの<a href="https://github.com/momdo/momdo.github.io/wiki/html5/">HTML5</a>�
 
 ## 二次著作権について
 
-訳者のGitHubアカウントに置かれているW3C仕様翻訳物の二次著作権は、特に断りの無い限り、W3C Document Licenseに従うものとします。上記日本語訳に限らず、W3C仕様書の日本語訳の冒頭によくある「W3Cの勧告は英語版のみが正規の仕様です。このサイトの日本語訳は参考に過ぎません。」や「翻訳について、翻訳上の誤りがありえます。」はW3C Document License（および<a href="https://www.w3.org/Consortium/Legal/IPR-FAQ">著作権FAQ</a>）の要請に基づく記述でもあります。W3C Document Licenseの日本語訳については、<a href="http://momdo.s35.xrea.com/web-html-test/spec/licence.html">当サイトのW3C翻訳物について</a>を参照ください。
+訳者のGitHubアカウントに置かれているW3C仕様翻訳物の二次著作権は、特に断りの無い限り、W3C Document Licenseに従うものとします。上記日本語訳に限らず、W3C仕様書の日本語訳の冒頭によくある「W3Cの勧告は英語版のみが正規の仕様です。このサイトの日本語訳は参考に過ぎません。」や「翻訳について、翻訳上の誤りがありえます。」は[W3C Document License](https://www.w3.org/ja/copyright/document-license-2023/)（および[知的財産権](https://www.w3.org/ja/copyright/intellectual-rights/#translations)）の要請に基づく記述でもあります。
 
 WHATWG HTMLに関しては、原文同様<a href="https://creativecommons.org/licenses/by/4.0/deed.ja">CC BY 4.0</a>に従うものとします。
