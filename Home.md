@@ -30,9 +30,6 @@ Wikiの<a href="https://github.com/momdo/momdo.github.io/wiki/html/">WHATWG HTML
 ## CSS関連
 
 - [CSS Snapshot 2026](https://momdo.github.io/css-2026/) ![W3C Note](http://img.shields.io/badge/-NOTE-blue.svg)
-- [CSS Snapshot 2025](https://momdo.github.io/css-2025/) ![W3C Note](http://img.shields.io/badge/-NOTE-blue.svg)
-- [CSS Snapshot 2024](https://momdo.github.io/css-2024/) ![W3C Note](http://img.shields.io/badge/-NOTE-blue.svg)
-- [CSS Snapshot 2023](https://momdo.github.io/css-2023/) ![W3C Note](http://img.shields.io/badge/-NOTE-blue.svg)
 - [CSS 2.2](https://momdo.github.io/css2/Overview.html) ![W3C First Public Working Draft](http://img.shields.io/badge/-FPWD-orange.svg)
 - [CSS Basic User Interface Module Level 3 (CSS3 UI)](https://momdo.github.io/css-ui/) ![W3C Recommendation](http://img.shields.io/badge/-REC-blue.svg)
 - [CSS Values and Units Module Level 3](https://momdo.github.io/css3-values/) ![W3C Candidate Recommendation](http://img.shields.io/badge/-CR-green.svg)
@@ -44,6 +41,18 @@ Wikiの<a href="https://github.com/momdo/momdo.github.io/wiki/html/">WHATWG HTML
 
 - [CSS 2.1](http://momdo.s35.xrea.com/web-html-test/spec/CSS21/cover.html) ![W3C Recommendation](http://img.shields.io/badge/-REC-blue.svg)
 - [CSS Namespaces Module Level 3](http://momdo.s35.xrea.com/web-html-test/spec/REC-css-namespaces-3-20140320.html) ![W3C Recommendation](http://img.shields.io/badge/-REC-blue.svg)
+
+### 以前のCSS Snapshot
+
+- [CSS Snapshot 2025](https://momdo.github.io/css-2025/) ![W3C Note](http://img.shields.io/badge/-NOTE-blue.svg)
+- [CSS Snapshot 2024](https://momdo.github.io/css-2024/) ![W3C Note](http://img.shields.io/badge/-NOTE-blue.svg)
+- [CSS Snapshot 2023](https://momdo.github.io/css-2023/) ![W3C Note](http://img.shields.io/badge/-NOTE-blue.svg)
+- [CSS Snapshot 2022](https://momdo.github.io/css-2022/) ![W3C Draft Note](http://img.shields.io/badge/-DNOTE-blue.svg)
+- [CSS Snapshot 2021](https://momdo.github.io/css-2021/) ![W3C Note](http://img.shields.io/badge/-NOTE-blue.svg)
+- [CSS Snapshot 2020](https://momdo.github.io/css-2020/) ![W3C Note](http://img.shields.io/badge/-NOTE-blue.svg)
+- [CSS Snapshot 2018](https://momdo.github.io/css-2018/) ![W3C Note](http://img.shields.io/badge/-NOTE-blue.svg)
+- [CSS Snapshot 2017](https://momdo.github.io/css-2017/) ![W3C Note](http://img.shields.io/badge/-NOTE-blue.svg)
+- [CSS Snapshot 2015](https://momdo.github.io/css-2015/) ![W3C Editor's Draft](http://img.shields.io/badge/-ED-red.svg)
 
 ## 部分訳等
 
@@ -70,15 +79,6 @@ Wikiの<a href="https://github.com/momdo/momdo.github.io/wiki/html5/">HTML5</a>�
 ### CSS関連
 
 - [CSS Device Adaptation Module Level 1](https://momdo.github.io/css-device-adapt-1/) ![W3C Working Draft](http://img.shields.io/badge/-WD-orange.svg)（css-viewportにリネームされたこともあり、翻訳メンテナンスを終了）
-
-### 以前のCSS Snapshot
-
-- [CSS Snapshot 2022](https://momdo.github.io/css-2022/) ![W3C Draft Note](http://img.shields.io/badge/-DNOTE-blue.svg)
-- [CSS Snapshot 2021](https://momdo.github.io/css-2021/) ![W3C Note](http://img.shields.io/badge/-NOTE-blue.svg)
-- [CSS Snapshot 2020](https://momdo.github.io/css-2020/) ![W3C Note](http://img.shields.io/badge/-NOTE-blue.svg)
-- [CSS Snapshot 2018](https://momdo.github.io/css-2018/) ![W3C Note](http://img.shields.io/badge/-NOTE-blue.svg)
-- [CSS Snapshot 2017](https://momdo.github.io/css-2017/) ![W3C Note](http://img.shields.io/badge/-NOTE-blue.svg)
-- [CSS Snapshot 2015](https://momdo.github.io/css-2015/) ![W3C Editor's Draft](http://img.shields.io/badge/-ED-red.svg)
 
 ## コンタクト
 
